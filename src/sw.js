@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ea-inflation-app-v5';
+const CACHE_NAME = 'ea-inflation-app-v6';
 
 // The "App Shell" — files to pre-cache for offline fallback
 const PRECACHE_ASSETS = [
